@@ -1,12 +1,12 @@
-### Hi, I'm Adriano 👋
+### Adriano Rangel-Guzman
 
-CS at Columbia, class of 2029. I build software people actually use. Open to a software engineering internship, summer 2027.
+CS student at Columbia, class of 2029. Looking for a software engineering internship for summer 2027.
 
-| Project | What it is |
-|---|---|
-| [**Miel**](https://github.com/adrimayy/miel) | Ordering, payments and delivery for a sourdough bakery in the Hamptons. Static site + Apps Script + Stripe, $0 a month to run. |
-| [**Earth Now**](https://github.com/adrimayy/earth-now) | The Earth from space, right now, all the way down to the street. WebGL, with real clouds rebuilt every hour. |
-| [**Where should you live?**](https://github.com/adrimayy/where-should-adriano-live) | Scores 174 countries and 744 cities on 26 factors, re-weighted by a short quiz. 8 languages. |
-| [**EHHS Extension**](https://github.com/adrimayy/EHHS-Chrome-Extension) | School links and a period timer for my high school, on the Chrome Web Store. |
+Some things I've made:
+
+- [**Miel**](https://github.com/adrimayy/miel): the ordering site for my mom's sourdough bread in the Hamptons. People order and pay online, and she gets a list of what to bake each week.
+- [**Earth Now**](https://github.com/adrimayy/earth-now): a globe of the Earth as it looks from space right now. The clouds update every hour from satellite data.
+- [**Where should you live?**](https://github.com/adrimayy/where-should-adriano-live): a map and a short quiz that rank countries and cities by what matters to you.
+- [**EHHS Extension**](https://github.com/adrimayy/EHHS-Chrome-Extension): a Chrome extension I made for my high school, with school links and a timer for the current period.
 
 [adrianorangel.org](https://www.adrianorangel.org) · [adriano.r@columbia.edu](mailto:adriano.r@columbia.edu) · [LinkedIn](https://www.linkedin.com/in/adriano-rangel/)
